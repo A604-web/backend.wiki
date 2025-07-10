@@ -28,4 +28,3 @@
 | `Build` | 빌드 관련 파일 수정 (예: package.json, webpack 설정 등) |
 | `Ci` | CI 설정 수정 (GitHub Actions, Jenkins 등) |
 | `Chore` | 기타 변경사항 (빌드 업무, 패키지 관리 등) |
-| `Revert` | 이전 커밋 되돌리기 |
