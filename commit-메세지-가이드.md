@@ -22,9 +22,4 @@
 | `Fix` | 버그 수정 |
 | `Docs` | 문서 수정 (README, 주석 등) |
 | `Style` | 코드 포맷팅, 세미콜론 누락 등 기능/로직에 영향 없는 변경 |
-| `Refactor` | 코드 리팩토링 (기능 변경 없이 구조 개선) |
-| `Perf` | 성능 개선 |
-| `Test` | 테스트 코드 추가 및 수정 |
-| `Build` | 빌드 관련 파일 수정 (예: package.json, webpack 설정 등) |
-| `Ci` | CI 설정 수정 (GitHub Actions, Jenkins 등) |
-| `Chore` | 기타 변경사항 (빌드 업무, 패키지 관리 등) |
+| `Internal` | 내부로직 변경 (빌드파일, 소스파일 모두 포함) |
